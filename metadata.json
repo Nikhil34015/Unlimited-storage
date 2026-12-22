@@ -1,0 +1,6 @@
+{
+  "name": "Vaultline",
+  "description": "Fast, organized cloud storage workspace with folders, drag-and-drop uploads, file previews, sharing controls, and storage analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
